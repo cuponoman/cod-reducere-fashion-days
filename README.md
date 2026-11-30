@@ -33,4 +33,4 @@ Datele sunt returnate ca un array simplu de obiecte, fara apeluri de retea nimic
 
 Pachetul este mentenat de echipa Cuponoman, acolo unde apar periodic si cupoane actualizate.
 
-Mai multe oferte gasesti la [https://cuponoman.ro/magazin/fashion-days](https://cuponoman.ro/magazin/fashion-days)...
+Cuvinte cheie: cupon, cod promotional, cod reducere, [voucher Fashion Days](https://cuponoman.ro/magazin/fashion-days) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
